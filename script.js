@@ -4,9 +4,15 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.addEventListener('click', function() {
             const targetId = this.getAttribute('data-toggle');
             const target = document.getElementById(targetId);
-            
+
             const isExpanded = target.classList.toggle('expanded');
             this.setAttribute('aria-expanded', isExpanded);
+
+            const labelEl = this.querySelector('.toggle-label');
+            const nextLabel = this.getAttribute(isExpanded ? 'data-label-open' : 'data-label-closed');
+            if (labelEl && nextLabel) {
+                labelEl.textContent = nextLabel;
+            }
         });
     });
 
@@ -18,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
             this.classList.add('active');
 
             const region = this.getAttribute('data-region');
-            const items = document.querySelectorAll('.travel-list label');
+            const items = document.querySelectorAll('.travel-list li');
 
             items.forEach(item => {
                 if (region === 'all' || item.dataset.continent === region) {
@@ -33,17 +39,13 @@ document.addEventListener('DOMContentLoaded', () => {
     // Ergonomie Google Maps
     const mapContainer = document.querySelector('.map-responsive');
     if (mapContainer) {
-        mapContainer.addEventListener('click', () => {
-            mapContainer.classList.add('active');
+        const activateMap = () => mapContainer.classList.add('active');
+        mapContainer.addEventListener('click', activateMap);
+        mapContainer.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                activateMap();
+            }
         });
-    }
-
-    // --- PROTECTION SCOLAIRE (Gardée telle quelle) ---
-    document.onselectstart = () => false;
-    document.oncontextmenu = () => false;
-    
-    if (window.sidebar) {
-        document.onmousedown = () => false;
-        document.onclick = () => true;
     }
 });

@@ -5,15 +5,15 @@
 
     <head>
 
-        <!-- Required meta tags - Ici, toutes les balises meta “classiques” et additionnelles sont volontairement incluses et parfois exagérées, dans le cadre d’un cours de formation pour débutants. L’objectif est de montrer l’ensemble des possibilités de meta tags Open Graph et Twitter card, de met de comprendre leur rôle dans le SEO, l’accessibilité, et l’affichage sur différents navigateurs et réseaux sociaux. -->
+        <!-- [Pédagogie] Ce <head> regroupe volontairement un large éventail de balises <meta> et <link> (standards, SEO, réseaux sociaux et historiques) afin d'illustrer leur rôle et de distinguer celles encore utilisées de celles devenues obsolètes. -->
 
-        <!-- Définition de l'encodage des caractères pour le site (UTF-8 supporte tous les caractères) -->
+        <!-- Encodage des caractères (indispensable en HTML5 : UTF-8 couvre la quasi-totalité des caractères et accents) -->
         <meta charset="utf-8">
-        <!-- Compatibilité avec Internet Explorer pour utiliser le mode le plus récent disponible -->
+        <!-- [Obsolète] Forçait Internet Explorer à utiliser son moteur de rendu le plus récent (inutile pour les navigateurs modernes) -->
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <!-- Définition de la langue principale du contenu -->
+        <!-- [Obsolète en HTML5] Indiquait la langue du document ; aujourd'hui remplacé par l'attribut lang="fr" sur la balise <html> -->
         <meta http-equiv="Content-Language" content="fr">
-        <!-- Contrôle du cache pour forcer le navigateur à ne pas utiliser d'anciennes versions -->
+        <!-- [Pédagogie / Déconseillé en production] Désactive la mise en cache par le navigateur ; utile en développement pour éviter les anciennes versions, mais pénalise les performances en production -->
         <meta http-equiv="Cache-Control" content="no-cache">
         <meta http-equiv="Expires" content="0">
 
@@ -24,21 +24,17 @@
         <!-- old <meta name="viewport" content="width=device-width"> -->
 
         <!-- Titre de la page affiché dans les onglets et moteurs de recherche -->
-        <title>Thierry Laval cv d'un développeur web</title>
+        <title>Thierry Laval — CV de développeur web</title>
 
-        <!-- Balises primaires pour les moteurs de recherche et affichage SEO -->
-        <meta name="title" content="Thierry Laval cv d'un développeur web">
+        <!-- [Non standard / SEO] Doublon de <title> parfois utilisé par d'anciens outils ; les moteurs modernes utilisent uniquement <title> -->
+        <meta name="title" content="Thierry Laval — CV de développeur web">
 
-        <!-- Balise meta description courte du site pour les moteurs de recherche -->
-        <meta name="description" content="Curriculum Vitae de Thierry Laval, Développeur web en freelance, expert e-commerce, Prestashop, WordPress, création de site web">
+        <!-- [SEO essentiel] Résumé affiché sous le titre dans les résultats des moteurs de recherche -->
+        <meta name="description" content="Curriculum Vitae de Thierry Laval, Développeur web en freelance, expert e-commerce, PrestaShop, WordPress, création de site web">
 
-        <!-- Balise méta-name de description du sujet principal de la page, utile pour l’indexation et métadonnées-->
+        <!-- [Historique] Métadonnées descriptives d'archive / annuaires (sujet, URL canonique d'origine, contact) ; ignorées par Google -->
         <meta name="Subject" content="CV Développeur web">
-
-        <!-- Balise de l'URL d'identification du site. -->
         <meta name="Identifier-Url" content="https://thierry-laval.github.io/P02-transformez-votre-cv-en-site-web/">
-
-        <!-- Balise de contact, adresse e-mail du propriétaire du site-->
         <meta name="Reply-To" content="contact@thierrylaval.dev">
 
         <!-- Balise attribut hreflang d'indication des langues disponibles pour le site pour le SEO international -->
@@ -53,18 +49,18 @@
         <!-- Balises Dublin Core pour la normalisation et archivage des métadonnées -->
         <meta name="DC.title" content="Thierry Laval CV">
         <meta name="DC.creator" content="Thierry Laval">
-        <meta name="DC.subject" content="Développeur web, Freelance, Prestashop, WordPress">
+        <meta name="DC.subject" content="Développeur web, Freelance, PrestaShop, WordPress">
         <meta name="DC.description" content="Curriculum Vitae de Thierry Laval, Développeur web en freelance">
         <meta name="DC.publisher" content="Thierry Laval">
-        <meta name="DC.date" content="2020-07-16">
+        <meta name="DC.date" content="2026-12-21">
         <meta name="DC.language" content="fr">
         <meta name="DC.rights" content="© thierrylaval.dev">
 
         <!-- Balises meta generator d'indication du logiciel utilisé pour créer la page (utile pour statistiques et debugging) -->
         <meta name="generator" content="Visual Studio Code (Version : 1.68.1)">
 
-        <!-- Balise meta mots clés pour le référencement et indexation par les moteurs de recherche -->
-        <meta name="keywords" content="Développeur web, Prestashop, WordPress, WooCommerce, e-commerce,Webmaster">
+        <!-- [Historique] Mots-clés SEO : utilisés dans les années 2000, mais totalement ignorés par Google depuis 2009 pour éviter le bourrage de mots-clés -->
+        <meta name="keywords" content="Développeur web, PrestaShop, WordPress, WooCommerce, e-commerce, Webmaster">
 
         <!-- SEO - Balise canonical pour consolider les signaux de liens provenant de différentes pages sur une seule URL avec indication de la page principale à indexer -->
         <link rel="canonical" href="https://thierry-laval.github.io/P02-transformez-votre-cv-en-site-web/" />
@@ -73,11 +69,7 @@
         <link rel="author" href="https://thierrylaval.dev">
         <link rel="publisher" href="https://thierrylaval.dev">
 
-        <!-- Navigation séquentielle entre pages (utile pour le SEO et l’UX) -->
-        <link rel="prev" href="URL_de_la_page_precedente">
-        <link rel="next" href="URL_de_la_page_suivante">
-
-        <!-- Balises diverses d'informations pour les  moteurs de recherches -->
+        <!-- [Historique] Anciennes balises pour robots et annuaires (fréquence de passage, public visé, zone géographique) : ignorées aujourd'hui sauf "Robots" -->
         <meta name="Revisit-After" content="7 days">
         <meta name="Robots" content="all">
         <meta name="Rating" content="general">
@@ -91,62 +83,29 @@
         <!-- Balises meta Open Graph pour le partage sur les réseaux sociaux (Facebook, LinkedIn…)  -->
         <meta property="og:type" content="website">
         <meta property="og:title" content="Curriculum Vitae de Thierry Laval">
-        <meta property="og:description" content="Curriculum Vitae de Thierry Laval, Développeur web en freelance, expert e-commerce, Prestashop, WordPress, création de site web">
-        <meta property="og:image" content="image/tiri.png?raw=true">
-        <meta property="og:url" content="https://thierry-laval.github.io/P02-transformez-votre-cv-en-site-web" />
-        <meta property="og:site_name" content="Curriculum Vitae" />
-        <meta property="article:published_time" content="2020-07-16T05:59:00+01:00">
-        <meta property="article:modified_time" content="2020-07-16T19:08:47+01:00">
-        <meta property="article:section" content="Curriculum Vitae de Thierry Laval">
-        <meta property="article:tag" content="Article Tag a mettre ici">
-        <meta property="fb:admins" content="Facebook numeric ID a mettre ici">
-        <meta property="article:author" content="Thierry Laval">
-        <meta property="og:locale" content="fr_FR">
-        <meta property="og:video" content="URL_de_video">
-        <meta property="og:audio" content="URL_de_audio">
+        <meta property="og:description" content="Curriculum Vitae de Thierry Laval, Développeur web en freelance, expert e-commerce, PrestaShop, WordPress, création de site web">
+        <meta property="og:image" content="https://thierry-laval.github.io/P02-transformez-votre-cv-en-site-web/image/tiri.png">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
-        <meta property="og:video:width" content="1280">
-        <meta property="og:video:height" content="720">
-        <meta property="og:audio:secure_url" content="URL_audio_securise">
-        <meta property="og:video:secure_url" content="URL_video_securise">
-        <meta property="og:determiner" content="the">
-        <meta property="og:updated_time" content="2026-01-29T00:00:00+01:00">
-        <meta property="og:see_also" content="https://thierrylaval.dev/autres-pages">
+        <meta property="og:url" content="https://thierry-laval.github.io/P02-transformez-votre-cv-en-site-web/" />
+        <meta property="og:site_name" content="Curriculum Vitae" />
+        <meta property="og:locale" content="fr_FR">
+        <meta property="og:updated_time" content="2026-12-21T00:00:00+01:00">
 
         <!-- Balises Twitter Card pour le partage sur Twitter -->
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Curriculum Vitae de Thierry Laval" />
-        <meta name="twitter:description" content="Curriculum Vitae de Thierry Laval, Développeur web en freelance, expert e-commerce, Prestashop, WordPress, création de site web" />
+        <meta name="twitter:description" content="Curriculum Vitae de Thierry Laval, Développeur web en freelance, expert e-commerce, PrestaShop, WordPress, création de site web" />
         <meta name="twitter:site" content="@thierry_Laval" />
         <meta name="twitter:creator" content="@thierry_Laval" />
         <meta name="twitter:image" content="https://thierry-laval.github.io/P02-transformez-votre-cv-en-site-web/image/tiri.png" />
-        <meta property="twitter:image" content="https://thierry-laval.github.io/P02-transformez-votre-cv-en-site-web/image/tiri.png" />
-
-        <!-- Champs à compléter manuellement si tu as une app ou un player -->
         <meta name="twitter:domain" content="thierrylaval.dev">
-        <meta name="twitter:player" content="URL_du_player_video_ou_embed_si_existe">
-        <meta name="twitter:player:width" content="LARGEUR_du_player_en_pixels">
-        <meta name="twitter:player:height" content="HAUTEUR_du_player_en_pixels">
-        <meta name="twitter:app:name:iphone" content="Nom_de_l_app_iPhone_si_existe">
-        <meta name="twitter:app:id:iphone" content="ID_de_l_app_iPhone">
-        <meta name="twitter:app:url:iphone" content="URL_de_l_app_iPhone">
-        <meta name="twitter:app:name:ipad" content="Nom_de_l_app_iPad_si_existe">
-        <meta name="twitter:app:id:ipad" content="ID_de_l_app_iPad">
-        <meta name="twitter:app:url:ipad" content="URL_de_l_app_iPad">
-        <meta name="twitter:app:name:googleplay" content="Nom_de_l_app_Android_si_existe">
-        <meta name="twitter:app:id:googleplay" content="ID_de_l_app_Android">
-        <meta name="twitter:app:url:googleplay" content="URL_de_l_app_Android">
 
         <!-- Icône tactile pour les appareils Apple (iPhone, iPad, etc.) -->
         <link rel="apple-touch-icon" href="./image/tiri.png">
 
         <!-- Favicon pour navigateurs classiques -->
         <link rel="shortcut icon" type="image/png" href="./image/tiri.png">
-
-        <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-        <link rel="mask-icon" href="safari-pinned-tab.svg" color="#5bbad5">
 
         <!-- Inclusion des icônes FontAwesome pour l'utilisation d'icônes vectorielles -->
         <link href="font_awesome/css/all.css" rel="stylesheet">
@@ -155,21 +114,18 @@
         <link href="./bootstrap-4.4.1-dist/css/bootstrap.css" rel="stylesheet">
         <link rel="stylesheet" type="text/css" href="./css/style-min.css">
 
-        <!-- Manifest pour les Progressive Web Apps (PWA) -->
-        <link rel="manifest" href="site.webmanifest">
-
     </head>
 
     <body>
 
         <div class="container">
             <header class="row">
-                <div class="col-sm-12 col-md-3 col-lg-3"> <img class="img-fluid" src="./image/tiri.png" alt="Profile picture" title="Un sourire sincère dégage une impression de fraîcheur qui est le propre des êtres humains. Si nous voulons voir apparaître de tels sourires, c’est à nous d’en créer les causes.">
+                <div class="col-sm-12 col-md-3 col-lg-3"> <img class="img-fluid" src="./image/tiri.png" alt="Photo de profil de Thierry Laval" title="Un sourire sincère dégage une impression de fraîcheur qui est le propre des êtres humains. Si nous voulons voir apparaître de tels sourires, c’est à nous d’en créer les causes.">
                 </div>
                 <div class="col-sm-12 col-md-9 col-lg-9">
                     <h1><span>Thierry</span>Laval</h1>
-                    <!--  J'ai réduit le soulignement du titre dans le css avec un <span> sur le h3 et j'ai mis un <mark> pour surligner freelance  -->
-                    <h3><span>Développeur web</span><mark> freelance</mark></h3>
+                    <!--  J'ai réduit le soulignement du titre dans le css avec un <span> sur le h2 et j'ai mis un <mark> pour surligner freelance  -->
+                    <h2><span>Développeur web</span><mark> freelance</mark></h2>
                 </div>
             </header>
             <main class="row">
@@ -178,17 +134,17 @@
                         <h2 class="bandeau">contact</h2>
                         <ul>
                             <li><strong>Adresse</strong>
-                                <p>Saint Sornin
-                                    <br>Charente maritime
+                                <p>Saint-Sornin
+                                    <br>Charente-Maritime
                                 </p><br>
                                 <!--  J'ai installé ici la carte de Google dans un iframe et dans un div avec une classe pour régler le problème du responsive avec ajout dans le css  -->
-                                <div class="map-responsive">
-                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193173.6353829302!2d-1.0653634472974334!3d45.834382761475474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48016da2befad6b9%3A0x73a9c5f5b744182!2s1%20Pl.%20Saint-Saturnin%2C%2017600%20Saint-Sornin!5e0!3m2!1sfr!2sfr!4v1632214431448!5m2!1sfr!2sfr" style="border:0;" allowfullscreen="" aria-label="Carte Google localisant Saint Sornin, Charente maritime" tabindex="0"></iframe>
+                                <div class="map-responsive" tabindex="0" role="region" aria-label="Carte Google localisant Saint-Sornin, Charente-Maritime">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193173.6353829302!2d-1.0653634472974334!3d45.834382761475474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48016da2befad6b9%3A0x73a9c5f5b744182!2s1%20Pl.%20Saint-Saturnin%2C%2017600%20Saint-Sornin!5e0!3m2!1sfr!2sfr!4v1632214431448!5m2!1sfr!2sfr" style="border:0;" allowfullscreen="" title="Carte Google localisant Saint-Sornin, Charente-Maritime"></iframe>
                                 </div>
                                 <!--  Fin du rajout de la carte de Google  -->
                             </li>
                             <li><strong>Téléphone</strong>
-                                <p><a href="tel:+33640663199">06 00 00 00 00</a></p>
+                                <p><a href="tel:+33600000000">06 00 00 00 00</a></p>
                             </li>
                             <li><strong>Email</strong>
                                 <p><a href="mailto:contact@thierrylaval.dev">contact@thierrylaval.dev</a></p>
@@ -197,12 +153,12 @@
                                 <p><a href="https://thierrylaval.dev" target="_blank" rel="noopener noreferrer">https://thierrylaval.dev</a></p>
                             </li>
                             <li><strong>Profils professionnels</strong>
-                                <p><a href="https://linkedin.com/in/thierry-laval" target="_blank" rel="noopener noreferrer">Linkedin</a> /
+                                <p><a href="https://linkedin.com/in/thierry-laval" target="_blank" rel="noopener noreferrer">LinkedIn</a> /
                                     <a href="https://www.malt.fr/profile/thierrylaval" target="_blank" rel="noopener noreferrer">Malt</a>
                                 </p>
                             </li>
                             <li><strong>Projets en cours</strong>
-                                <p><a href="https://github.com/thierry-laval" target="_blank" rel="noopener noreferrer">Mon Github</a></p>
+                                <p><a href="https://github.com/thierry-laval" target="_blank" rel="noopener noreferrer">Mon GitHub</a></p>
                             </li>
                         </ul>
                     </section>
@@ -221,127 +177,130 @@
 
                     <!--  J'ai rajouté ici le code pour le block de texte Formations -->
                     <article>
-                        <div class="titles"> <i class="fas fa-graduation-cap fa-2x"></i>
-                            <h3>formation</h3>
+                        <div class="titles"> <i class="fas fa-graduation-cap fa-2x" aria-hidden="true"></i>
+                            <h2>Formation</h2>
                         </div>
-                        <section> <i class="far fa-circle"></i>
+                        <section> <i class="far fa-circle" aria-hidden="true"></i>
                             <div>1983 - 1988</div>
                             <div>
-                                <h2>École Militaire des Transmissions</h2>
-                                <h3>Formateur en Cryptorégulation</h3>
+                                <h3>École Militaire des Transmissions</h3>
+                                <h4>Formateur en crypto-régulation</h4>
                                 <p>Brevet militaire de <strong>crypto-régulation</strong> en transmissions informatiques. Maîtrise des méthodes et techniques pédagogiques d’enseignement. Instructeur en transmissions informatiques.</p>
                             </div>
                         </section>
-                        <section> <i class="far fa-circle"></i>
+                        <section> <i class="far fa-circle" aria-hidden="true"></i>
                             <div>1989 - 2009</div>
                             <div>
-	                                <h2>Je suis parti visiter le monde (+ de 50 pays & territoires)</h2>
-	                                <h3>Rencontrer les gens, apprendre les différentes cultures</h3>
-		                                <p>Professionnel polyvalent avec une expérience en mode nomade dans les domaines suivants : sécurité, convoyage de voiliers, gestion d’hébergements et de commerces, direction d’agence d’infographie et de reprographie, vente et installation de matériel informatique, achats internationaux et export, création de sites web, enseignement de l’informatique et de l’anglais. <button class="toggle-btn travel-toggle" type="button" data-toggle="pays_visites" aria-expanded="false">Voir les pays visités</button></p>
+	                                <h3>Voyages et expériences à l'international (+ de 50 pays & territoires)</h3>
+	                                <h4>Rencontrer les gens, apprendre les différentes cultures</h4>
+		                                <p>Professionnel polyvalent avec une expérience en mode nomade dans les domaines suivants : sécurité, convoyage de voiliers, gestion d’hébergements et de commerces, direction d’agence d’infographie et de reprographie, vente et installation de matériel informatique, achats internationaux et export, création de sites web, enseignement de l’informatique et de l’anglais. <button class="toggle-btn travel-toggle" type="button" data-toggle="pays_visites" data-label-closed="Voir les pays visités" data-label-open="Masquer les pays visités" aria-expanded="false" aria-controls="pays_visites"><span class="toggle-label">Voir les pays visités</span> <i class="fas fa-chevron-down toggle-icon" aria-hidden="true"></i></button></p>
 	                                <div id="pays_visites" class="toggle-content travel-panel">
 	                                    <div class="travel-filters" aria-label="Filtrer les pays visités par région">
-	                                        <button type="button" data-region="all">Tous</button>
+	                                        <button type="button" class="active" data-region="all">Tous</button>
 	                                        <button type="button" data-region="Europe">Europe</button>
 	                                        <button type="button" data-region="Asie">Asie</button>
 	                                        <button type="button" data-region="Afrique">Afrique</button>
 	                                        <button type="button" data-region="Ameriques">Amériques</button>
 	                                        <button type="button" data-region="DOM">DOM</button>
 	                                    </div>
-	                                    <div class="travel-list">
+	                                    <ul class="travel-list">
 	                                        <!-- Europe -->
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Allemagne</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Andorre</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Autriche</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Belgique</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Chypre</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Danemark</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Finlande</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> France</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Irlande</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Italie</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Liechtenstein</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Luxembourg</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Monaco</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Norvège</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Pays-Bas</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Pologne</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Portugal</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Royaume-Uni</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Russie</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Suède</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Suisse</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Turquie</label>
-	                                        <label data-continent="Europe"><i class="fas fa-circle travel-bullet"></i> Vatican</label>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Allemagne</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Andorre</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Autriche</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Belgique</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Chypre</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Danemark</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Espagne</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Finlande</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> France</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Irlande</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Italie</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Liechtenstein</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Luxembourg</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Monaco</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Norvège</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Pays-Bas</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Pologne</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Portugal</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Royaume-Uni</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Russie</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Suède</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Suisse</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Turquie</li>
+	                                        <li data-continent="Europe"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Vatican</li>
 
 	                                        <!-- Afrique -->
-	                                        <label data-continent="Afrique"><i class="fas fa-circle travel-bullet"></i> Afrique du Sud</label>
-	                                        <label data-continent="Afrique"><i class="fas fa-circle travel-bullet"></i> Côte d’Ivoire</label>
-	                                        <label data-continent="Afrique"><i class="fas fa-circle travel-bullet"></i> Djibouti</label>
-	                                        <label data-continent="Afrique"><i class="fas fa-circle travel-bullet"></i> Égypte</label>
-	                                        <label data-continent="Afrique"><i class="fas fa-circle travel-bullet"></i> Maroc</label>
-	                                        <label data-continent="Afrique"><i class="fas fa-circle travel-bullet"></i> République centrafricaine</label>
-	                                        <label data-continent="Afrique"><i class="fas fa-circle travel-bullet"></i> Tchad</label>
+	                                        <li data-continent="Afrique"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Afrique du Sud</li>
+	                                        <li data-continent="Afrique"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Côte d’Ivoire</li>
+	                                        <li data-continent="Afrique"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Djibouti</li>
+	                                        <li data-continent="Afrique"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Égypte</li>
+	                                        <li data-continent="Afrique"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Maroc</li>
+	                                        <li data-continent="Afrique"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> République centrafricaine</li>
+	                                        <li data-continent="Afrique"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Tchad</li>
 
 	                                        <!-- Asie -->
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Afghanistan</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Bangladesh</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Birmanie / Myanmar</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Cambodge</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Chine</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Inde</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Israël</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Laos</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Liban</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Malaisie</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Népal</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Philippines</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Singapour</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Sri Lanka</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Thaïlande</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Vietnam</label>
-	                                        <label data-continent="Asie"><i class="fas fa-circle travel-bullet"></i> Ouzbékistan</label>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Afghanistan</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Bangladesh</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Birmanie / Myanmar</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Cambodge</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Chine</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Inde</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Indonésie</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Israël</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Laos</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Liban</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Malaisie</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Népal</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Ouzbékistan</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Philippines</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Singapour</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Sri Lanka</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Thaïlande</li>
+	                                        <li data-continent="Asie"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Vietnam</li>
 
 	                                        <!-- Amériques -->
-	                                        <label data-continent="Ameriques"><i class="fas fa-circle travel-bullet"></i> Cuba</label>
+	                                        <li data-continent="Ameriques"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Cuba</li>
 
 	                                        <!-- DOM -->
-	                                        <label data-continent="DOM"><i class="fas fa-circle travel-bullet"></i> Guadeloupe</label>
-	                                        <label data-continent="DOM"><i class="fas fa-circle travel-bullet"></i> Martinique</label>
-	                                        <label data-continent="DOM"><i class="fas fa-circle travel-bullet"></i> Guyane française</label>
-	                                    </div>
+	                                        <li data-continent="DOM"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Guadeloupe</li>
+	                                        <li data-continent="DOM"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Martinique</li>
+	                                        <li data-continent="DOM"><i class="fas fa-circle travel-bullet" aria-hidden="true"></i> Guyane française</li>
+	                                    </ul>
 	                                </div>
 	                            </div>
 	                        </section>
-                        <section> <i class="far fa-circle"></i>
-                            <div>2010 - 2017</div>
+                        <section> <i class="far fa-circle" aria-hidden="true"></i>
+                            <div>1995 - 1996
+                                <br>France-Paris
+                            </div>
                             <div>
-                                <h2>Chef d'entreprise</h2>
-                                <h3>France / Asie du sud-est</h3>
-                                <p>Co-créateur de la marque Oley Ola Cie, j’ai participé à toutes les étapes : conception
-                                    des produits, mise en place de la chaîne de fabrication, importation et commercialisation en France. J’ai développé la boutique en ligne de l’entreprise oleyolacie.com sous PrestaShop.</p>
+                                <h3>L'école Marcorel</h3>
+                                <h4>Formation maquettiste exécutant P.A.O. (infographiste)</h4>
+                                <p>Apprentissage de la chaîne graphique avec Photoshop, Illustrator et QuarkXPress. Réalisation de photomontages et travaux d’impression.</p>
                             </div>
                         </section>
-                        <section> <i class="far fa-circle"></i>
+                        <section> <i class="far fa-circle" aria-hidden="true"></i>
                             <div>2018 - 2019</div>
                             <div>
-                                <h2>Autoformation en e-commerce</h2>
-                                <h3>Acquisition complète des compétences du commerce en ligne</h3>
-                                <p>Création et gestion de boutiques en ligne avec Prestashop et WordPress. Maîtrise de Google Analytics et Webmaster Tools. Connaissance des places de marché (eBay, Amazon, AliExpress, Cdiscount, Google Shopping). Gestion des réseaux sociaux, SEO, acquisition de trafic, analyse concurrentielle, rédaction de cahiers des charges.</p>
+                                <h3>Autoformation en e-commerce</h3>
+                                <h4>Acquisition complète des compétences du commerce en ligne</h4>
+                                <p>Création et gestion de boutiques en ligne avec PrestaShop et WordPress. Maîtrise de Google Analytics et Webmaster Tools. Connaissance des places de marché (eBay, Amazon, AliExpress, Cdiscount, Google Shopping). Gestion des réseaux sociaux, SEO, acquisition de trafic, analyse concurrentielle, rédaction de cahiers des charges.</p>
                             </div>
                         </section>
-                        <section> <i class="far fa-circle"></i>
+                        <section> <i class="far fa-circle" aria-hidden="true"></i>
                             <div>2020 - 2021</div>
                             <div>
-                                <h2>HTML5 & CSS3 – remise à niveau</h2>
-                                <h3>Formation intensive au C.R.I.R de Rochefort</h3>
+                                <h3>HTML5 & CSS3 – remise à niveau</h3>
+                                <h4>Formation intensive au C.R.I.R. de Rochefort</h4>
                                 <p>Mise à jour sur les dernières versions et bonnes pratiques du HTML5 et CSS3, avec exercices pratiques de construction de pages web.</p>
                             </div>
                         </section>
-                        <section> <i class="far fa-dot-circle"></i>
+                        <section> <i class="far fa-dot-circle" aria-hidden="true"></i>
                             <div>2020 - 2022</div>
                             <div>
-                                <h2>Développeur web – remise à niveau</h2>
-                                <h3>Formation diplômante chez OpenClassrooms</h3>
+                                <h3>Développeur web – remise à niveau</h3>
+                                <h4>Formation diplômante chez OpenClassrooms</h4>
                                 <p>Remise à niveau et perfectionnement en intégration de maquettes graphiques, HTML5 et CSS3 pour contenu multimédia et animation, développement de sites web responsive, optimisation SEO, interactivité avec JavaScript, utilisation d’API pour exploiter des données externes, gestion de comptes utilisateurs, conception maintenable avec gestion des erreurs, création et gestion de bases de données.</p>
                             </div>
                         </section>
@@ -349,34 +308,34 @@
 
                     <!--  J'ai rajouté ici le code pour ouvrir ou fermer le block de texte Diplômes -->
                     <article>
-                        <div class="titles"> <i class="fas fa-graduation-cap"></i>
-                            <h3>Diplômes</h3>
-                            <button class="toggle-btn" type="button" data-toggle="a_masquer1" aria-expanded="false">Ouvrir / Fermer</button>
+                        <div class="titles"> <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                            <h2>Diplômes</h2>
+                            <button class="toggle-btn" type="button" data-toggle="a_masquer1" data-label-closed="Ouvrir" data-label-open="Fermer" aria-expanded="false" aria-controls="a_masquer1"><span class="toggle-label">Ouvrir</span> <i class="fas fa-chevron-down toggle-icon" aria-hidden="true"></i></button>
                         </div>
                         <div id="a_masquer1" class="toggle-content">
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>Développement web</div>
                                 <div>
-                                    <h2>Développement web</h2>
-                                        <p>BAC+2 (BTS) Développeur Web.<br>
+                                    <h3>Développement web</h3>
+                                        <p>BAC+2 (BTS) Développeur web.<br>
                                             BMP1 Crypto-régulation des transmissions informatiques (école militaire).<br>
                                             T.E.S.O.L. Teacher of English to Speakers of Other Languages.<br>
                                             Alternance certifiée d'Infographiste Maquettiste PAO (1600 h).<br>
-                                            Certifications sur les CMS Prestashop et WordPress.<br>
+                                            Certifications sur les CMS PrestaShop et WordPress.<br>
                                             Certifications sur le HTML5/CSS3.<br>
                                             Plus de 130 certificats couvrant les technologies du web.</p>
                                 </div>
                             </section>
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>Maritime</div>
                                     <div>
-                                        <h2>Voile hauturière</h2>
+                                        <h3>Voile hauturière</h3>
                                         <p> C.I.N. Certificat d'initiation nautique.<br>
                                             P.C.M. Motoriste maritime.<br>
-                                            C.T.E. Certificat restreint de radiotéléphonie.<br>
+                                            C.R.R. Certificat restreint de radiotéléphonie.<br>
                                             B.N.S. Brevet national de secourisme.<br>
                                             Diplôme de Moniteur fédéral croisière hauturière.<br>
-                                            B.P.P.V. Brevet de patron à la plaisance (voile)</p>
+                                            B.P.P.V. Brevet de patron à la plaisance (voile).</p>
                                 </div>
                             </section>
                         </div>
@@ -384,113 +343,102 @@
 
                     <!--  J'ai rajouté ici le code pour ouvrir ou fermer le block de texte Expérience professionnelle -->
                     <article>
-                        <div class="titles"> <i class="fas fa-briefcase"></i>
-                            <h3>Expérience professionnelle</h3>
-                            <button class="toggle-btn" type="button" data-toggle="a_masquer" aria-expanded="false">Ouvrir / Fermer</button>
+                        <div class="titles"> <i class="fas fa-briefcase" aria-hidden="true"></i>
+                            <h2>Expérience professionnelle</h2>
+                            <button class="toggle-btn" type="button" data-toggle="a_masquer" data-label-closed="Ouvrir" data-label-open="Fermer" aria-expanded="false" aria-controls="a_masquer"><span class="toggle-label">Ouvrir</span> <i class="fas fa-chevron-down toggle-icon" aria-hidden="true"></i></button>
                         </div>
                         <div id="a_masquer" class="toggle-content">
 
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>1983 - 1988
                                     <br>France-Montélimar
                                 </div>
                                 <div>
-                                        <h2>Armée Française</h2>
-                                        <h3>Sous officier</h3>
+                                        <h3>Armée Française</h3>
+                                        <h4>Sous-officier</h4>
                                         <p>Militaire de carrière, formateur en transmissions et systèmes de cryptage informatique. Formation initiale sur le réseau d’agences de projets de recherche avancée (DARPA), puis travail sur MILNET, SFNet et ARPANET. Missions effectuées dans des ambassades et consulats.</p>
                                 </div>
                             </section>
 
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>1989 - 1991
                                     <br>France-Monde
                                 </div>
                                 <div>
-                                    <h2>SAS Security</h2>
-                                    <h3>Coordinateur d'équipes de surveillance</h3>
+                                    <h3>SAS Security</h3>
+                                    <h4>Coordinateur d'équipes de surveillance</h4>
                                     <p>Surveillance des réseaux au sein d’une société de sécurité et de protection des intérêts français à l’étranger. Sécurisation de sites sensibles et formation du personnel local.</p>
                                 </div>
                             </section>
 
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>1992 - 1994
                                     <br>France-Europe
                                 </div>
                                 <div>
-                                    <h2>Les Glénans</h2>
-                                    <h3>Moniteur de voile</h3>
-                                    <p>Instructeur de voile hauturière, diplômé de la marine marchande et spécialiste de la survie en mer. J’enseignais la navigation, la météorologie et la gestion de la vie en groupe à bord de navires de plaisance, à terre et en mer. Détaché dans toutes les bases nautiques de l’association.</p>
+                                    <h3>Les Glénans</h3>
+                                    <h4>Moniteur de voile</h4>
+                                    <p>Instructeur de voile hauturière, diplômé de la marine marchande et spécialiste de la survie en mer. Enseignement de la navigation, de la météorologie et de la gestion de la vie en groupe à bord de navires de plaisance, à terre et en mer. Détachement dans toutes les bases nautiques de l’association.</p>
                                 </div>
                             </section>
 
-                            <section> <i class="far fa-circle"></i>
-                                <div>1995 - 1996
-                                    <br>France-Paris
-                                </div>
-                                <div>
-                                    <h2>L'école Marcorel</h2>
-                                    <h3>Formation maquettiste exécutant P.A.O (infographiste)</h3>
-                                    <p>Apprentissage de la chaîne graphique avec Photoshop, Illustrator et QuarkXPress. Réalisation de photomontages et travaux d’impression.</p>
-                                </div>
-                            </section>
-
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>1997 - 1999
                                     <br>France-Caraïbes
 
                                 </div>
                                 <div>
-                                    <h2>Mooring</h2>
-                                    <h3>Convoyeur de voilier</h3>
-                                    <p>Skipper professionnel, titulaire du BPPV (Brevet Patron Plaisance Voile). Formation en mécanique marine diesel (750 kW), brevet fédéral voile habitable 1er degré (FFVoile), stage World Sailing - SMF - Survie Mer Formation et STCW sécurité maritime, certificat radiotéléphoniste restreint (CRR), AFPS (premiers secours) et formations médicales niveau 2 et 3. Permis hauturier. J’effectuais le convoyage de bateaux pour particuliers ou pour des missions océanographiques, ainsi que des projets sportifs et d’aventures sur voiliers monocoques ou multicoques, en mer et par toutes saisons. Zones naviguées : Océan Atlantique, Mer des Caraïbes, Afrique du Sud.</p>
+                                    <h3>Mooring</h3>
+                                    <h4>Convoyeur de voilier</h4>
+                                    <p>Skipper professionnel, titulaire du BPPV (Brevet Patron Plaisance Voile). Formation en mécanique marine diesel (750 kW), brevet fédéral voile habitable 1er degré (FFVoile), stage World Sailing - SMF - Survie Mer Formation et STCW sécurité maritime, certificat radiotéléphoniste restreint (CRR), AFPS (premiers secours) et formations médicales niveau 2 et 3. Permis hauturier. Convoyage de bateaux pour particuliers ou pour des missions océanographiques, ainsi que projets sportifs et d’aventures sur voiliers monocoques ou multicoques, en mer et par toutes saisons. Zones naviguées : océan Atlantique, mer des Caraïbes, Afrique du Sud.</p>
                                 </div>
                             </section>
 
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>2000 - 2004
                                     <br>Inde – Pondichéry – Thaïlande
 
                                 </div>
                                 <div>
-                                    <h2>Lumtadulok SA</h2>
-                                    <h3>Infographiste – Technicien informatique</h3>
+                                    <h3>Lumtadulok SA</h3>
+                                    <h4>Infographiste – Technicien informatique</h4>
                                     <p>Création de l’agence de reprographie Lumtadulok en Asie : logo, flyers, menus de restaurant et autres impressions sérigraphiques. Technicien informatique : conditionnement, installation de matériel et formation des utilisateurs afin de leur permettre de maîtriser les outils informatiques régulièrement utilisés dans le cadre du travail.</p>
                                 </div>
                             </section>
 
-                            <section> <i class="far fa-circle"></i>
+                            <section> <i class="far fa-circle" aria-hidden="true"></i>
                                 <div>2005 - 2010
                                     <br>Thaïlande – Bangkok
 
                                 </div>
                                 <div>
-                                    <h2>cpl-inter.com</h2>
-                                    <h3>Acheteur / Fournisseur international (zone Asie)</h3>
+                                    <h3>cpl-inter.com</h3>
+                                    <h4>Acheteur / Fournisseur international (zone Asie)</h4>
                                     <p>Mise en place de réseaux d’achats, importation et exportation. Gestion des relations avec les acheteurs européens. Développement de structures d’accueil pour le public international. Acheteur international/exportateur de marchandises en zone Asie. Élaboration de solutions logistiques permettant aux importateurs de créer leurs produits, de les acheminer et de les diffuser efficacement.</p>
                                 </div>
                             </section>
 
-                            <section> <i class="far fa-dot-circle"></i>
+                            <section> <i class="far fa-dot-circle" aria-hidden="true"></i>
                                 <div>2010 - 2020
                                     <br>France-Thaïlande
                                 </div>
                                 <div>
-                                    <h2>Oley Ola Cie</h2>
-                                    <h3>Responsable du développement</h3>
+                                    <h3>Oley Ola Cie</h3>
+                                    <h4>Responsable du développement</h4>
                                     <p>
-                                        Entreprise familiale spécialisée dans la création, la fabrication, l’importation et la vente en boutique ainsi que sur les places de marché, en gros et au détail. Mise en place d’une chaîne de fabrication en Asie et création de la logistique de transport international vers l’Europe. Développement des zones de vente et mise en place de boutiques en ligne avec Prestashop, utilisation de WordPress et optimisation SEO. Gestion et encadrement des activités : développement des gammes de produits, analyse des données chiffrées et statistiques, veille concurrentielle, conception et lancement de nouveaux outils commerciaux et marketing. Élaboration d’un plan marketing opérationnel pertinent et adapté aux attentes du marché.
+                                        Entreprise familiale spécialisée dans la création, la fabrication, l’importation et la vente en boutique ainsi que sur les places de marché, en gros et au détail. Mise en place d’une chaîne de fabrication en Asie et création de la logistique de transport international vers l’Europe. Développement des zones de vente et mise en place de boutiques en ligne (dont oleyolacie.com) avec PrestaShop, utilisation de WordPress et optimisation SEO. Gestion et encadrement des activités : développement des gammes de produits, analyse des données chiffrées et statistiques, veille concurrentielle, conception et lancement de nouveaux outils commerciaux et marketing. Élaboration d’un plan marketing opérationnel pertinent et adapté aux attentes du marché.
                                     </p>
                                 </div>
                             </section>
 
-                            <section> <i class="far fa-dot-circle"></i>
-                                <div>2020 - Maintenant
+                            <section> <i class="far fa-dot-circle" aria-hidden="true"></i>
+                                <div>Depuis 2020
                                     <br>France
                                 </div>
                                 <div>
-                                    <h2>Freelance</h2>
-                                    <h3>Développeur Web - Chef de projet</h3>
-                                    <p>Développeur Web proposant des solutions clés en main, de la conception au déploiement. Création de sites vitrines, développement WordPress, e-commerce avec Prestashop. Audit et stratégie SEO. Mise en place de sites personnels. Intervention possible à la demande sur des projets existants.
+                                    <h3>Freelance</h3>
+                                    <h4>Développeur web - Chef de projet</h4>
+                                    <p>Développeur web proposant des solutions clés en main, de la conception au déploiement. Création de sites vitrines, développement WordPress, e-commerce avec PrestaShop. Audit et stratégie SEO. Mise en place de sites personnels. Intervention possible à la demande sur des projets existants.
                                     </p>
                                 </div>
                             </section>
@@ -506,27 +454,27 @@
                     <h2 class="bandeau">Loisirs</h2>
                     <div>
                         <!-- Icônes représentant les loisirs principaux -->
-                        <i class="fas fa-anchor" title="Je suis fan de voile"></i>
-                        <i class="fas fa-laptop-code" title="J'aime travailler avec un ordinateur"></i>
-                        <i class="fas fa-globe-europe" title="Pays visités : France, Belgique, Luxembourg, Hollande, Allemagne, Norvège, Suisse, Autriche, Italie, Espagne, Maroc, Portugal, Guadeloupe, Martinique, Inde, Népal, Russie, Angleterre, Afrique du Sud, Thaïlande, Laos, Vietnam, Birmanie, Malaisie, Singapour, Indonésie, Israël, Égypte."></i>
+                        <i class="fas fa-anchor" title="Je suis fan de voile" aria-label="Voile"></i>
+                        <i class="fas fa-laptop-code" title="J'aime travailler avec un ordinateur" aria-label="Informatique et développement"></i>
+                        <i class="fas fa-globe-europe" title="Plus de 50 pays et territoires visités en Europe, Afrique, Asie, Amériques et DOM." aria-label="Voyages"></i>
                     </div>
                 </div>
 
                 <!-- Colonne recommandations -->
                 <div class="col-sm-12 col-md-9 col-lg-9">
                     <div class="titles">
-                        <i class="fas fa-pencil-alt"></i>
-                        <h3>Recommandations</h3>
+                        <i class="fas fa-pencil-alt" aria-hidden="true"></i>
+                        <h2>Recommandations</h2>
                     </div>
                     <section>
                         <div>
-                            <h2>Audrey RENVOISÉ</h2>
+                            <h3>Audrey RENVOISÉ</h3>
                             <p>International trade manager</p>
                             <p>Oley Ola Cie</p>
                             <a href="mailto:contact@oleyolacie.com" rel="noopener noreferrer">contact@oleyolacie.com</a>
                         </div>
                         <div>
-                            <h2>Farrokh BULSARA</h2>
+                            <h3>Farrokh BULSARA</h3>
                             <p>Facilities Manager</p>
                             <p>Irani UK Services Ltd</p>
                             <a href="mailto:farrokh-bulsara@gmx.co.uk" rel="noopener noreferrer">farrokh-bulsara@gmx.co.uk</a>

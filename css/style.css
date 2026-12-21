@@ -156,14 +156,14 @@ header h1 span {
     font-family: "caviar_dreamsbold";
 }
 
-header h3 {
+header h2 {
     margin-bottom: 0;
     font-family: arial, sans-serif;
     font-size: 1.3em;
     line-height: 1.4;
 }
 
-header h3 span {
+header h2 span {
     color: inherit;
     font-size: 1.3em;
     -webkit-text-decoration-line: underline;
@@ -224,7 +224,8 @@ li strong {
     margin: 30px 35px;
     font-family: arial, sans-serif;
     font-size: 1em;
-    text-align: left;
+    text-align: justify;
+    hyphens: auto;
 }
 
 /* Carte Google responsive : le ratio est conservé grâce au padding-bottom. */
@@ -251,7 +252,7 @@ li strong {
 /* Effet parallax décoratif placé sous la présentation. */
 .img1 {
     height: 150px;
-    background-image: url("https://github.com/thierry-laval/cv/blob/master/image/image-du-parallax.jpeg?raw=true");
+    background-image: url("../image/image-du-parallax.jpeg");
     background-attachment: fixed;
     background-position: 0 center;
     background-size: contain;
@@ -284,8 +285,8 @@ li strong {
 .toggle-content.expanded {
     max-height: 9999px; /* Valeur très grande pour s'assurer que le contenu ne soit jamais coupé */
     opacity: 1;
-    margin-bottom: 3vh;
-    padding-bottom: 30px; /* Sécurité augmentée pour le redimensionnement responsive */
+    margin-bottom: 0;
+    padding-bottom: 20px; /* Sécurité pour le redimensionnement responsive */
 }
 
 /* Ajustement de la marge quand replié */
@@ -293,7 +294,7 @@ article:has(> .toggle-content:not(.expanded)) .titles {
     margin-bottom: 0;
 }
 
-.titles h3 {
+.titles h2 {
     margin: 0;
     padding: 0;
     font-family: "caviar_dreamsbold";
@@ -308,21 +309,54 @@ article:has(> .toggle-content:not(.expanded)) .titles {
     font-size: 2em;
 }
 
-/* Boutons toggle pour les blocs Diplômes et Expérience professionnelle. */
+/* Boutons toggle pour les blocs Diplômes, Expérience professionnelle et Pays visités. */
 .toggle-btn {
-    margin-left: 0.5em;
-    padding: 0;
-    border: none;
-    background: none;
-    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: 0.3em 0.9em;
+    border: 1.5px solid var(--primary-blue);
+    border-radius: 999px;
+    background-color: var(--bg-white);
+    color: var(--text-dark);
     cursor: pointer;
-    font-family: inherit;
-    font-size: inherit;
-    text-decoration: underline;
+    font-family: arial, sans-serif;
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
 }
 
-.toggle-btn:hover {
-    color: var(--primary-blue);
+.titles .toggle-btn {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.toggle-btn:hover,
+.toggle-btn[aria-expanded="true"] {
+    background-color: var(--primary-blue);
+    color: var(--bg-white);
+    box-shadow: 0 3px 10px rgba(0, 191, 244, 0.28);
+}
+
+.toggle-btn:active {
+    transform: scale(0.97);
+}
+
+.toggle-btn:focus-visible {
+    outline: 2px solid var(--primary-blue);
+    outline-offset: 2px;
+}
+
+.toggle-icon {
+    font-size: 0.85em;
+    transition: transform 0.3s ease;
+}
+
+.toggle-btn[aria-expanded="true"] .toggle-icon {
+    transform: rotate(180deg);
 }
 
 /* Puces pour la liste des pays */
@@ -340,6 +374,10 @@ article:has(> .toggle-content:not(.expanded)) .titles {
 main article,
 footer .col-lg-9 {
     padding: 0 5vw;
+}
+
+main article {
+    margin-bottom: 4vh;
 }
 
 main article section {
@@ -365,7 +403,7 @@ main article section div:nth-child(3) {
     flex: 1;
 }
 
-main article section h2 {
+main article section h3 {
     font-family: "caviar_dreamsbold";
     font-size: 1.2em;
     line-height: 1.5;
@@ -373,7 +411,7 @@ main article section h2 {
     padding-top: 5px;
 }
 
-main article section h3 {
+main article section h4 {
     font-family: "caviar_dreamsregular";
     font-size: 0.9em;
     text-transform: uppercase;
@@ -386,7 +424,10 @@ main article section p {
 
 /* Liste interactive des pays visités. */
 .travel-toggle {
-    margin-left: 0.35em;
+    margin-left: 0.4em;
+    padding: 0.2em 0.75em;
+    font-size: 0.85em;
+    vertical-align: baseline;
 }
 
 .travel-filters {
@@ -415,7 +456,7 @@ main article section p {
     to { opacity: 1; transform: scale(1); }
 }
 
-.travel-list label:not(.hidden) {
+.travel-list li:not(.hidden) {
     animation: fadeInScale 0.4s ease forwards;
 }
 
@@ -423,19 +464,20 @@ main article section p {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.35em 1.5em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
     font-family: arial, sans-serif;
     font-size: 0.9em;
 }
 
-.travel-list label {
+.travel-list li {
     display: block;
+    margin-bottom: 0;
+    padding-bottom: 0;
 }
 
-.travel-list input {
-    margin-right: 0.4em;
-}
-
-.travel-list label.hidden {
+.travel-list li.hidden {
     display: none;
 }
 
@@ -444,7 +486,7 @@ main article section p {
    ========================================================================== */
 
 footer {
-    min-height: 35vh; /* Utilisation de min-height pour éviter de couper les recommandations */
+    min-height: 24vh; /* Utilisation de min-height pour éviter de couper les recommandations */
 }
 
 footer .col-lg-3 {
@@ -471,7 +513,12 @@ footer .col-lg-3 i {
 }
 
 footer .col-lg-9 {
-    padding-top: 5vh;
+    padding-top: 0;
+    padding-bottom: 2.5vh;
+}
+
+footer .titles {
+    margin-bottom: 2.5vh;
 }
 
 footer section {
@@ -485,15 +532,19 @@ footer section div {
     text-align: left;
 }
 
-footer section h2 {
-    margin-bottom: 3vh;
+footer section h3 {
+    margin-bottom: 0.6rem;
     font-size: 1.1em;
+}
+
+footer section p {
+    margin-bottom: 0.35rem;
 }
 
 footer section p,
 footer section a {
     font-size: 1em;
-    line-height: 0.4em;
+    line-height: 1.4;
 }
 
 /* ==========================================================================
@@ -531,7 +582,7 @@ footer section a {
         font-family: "caviar_dreamsregular";
     }
 
-    header h3 {
+    header h2 {
         display: flex;
         justify-content: center;
         padding-bottom: 5vh;
@@ -553,7 +604,7 @@ footer section a {
     }
 
     .aboutme p {
-        text-justify: none;
+        text-align: justify;
     }
 
     ul {
@@ -564,8 +615,7 @@ footer section a {
         text-align: center;
     }
 
-    li strong,
-    li:nth-child(5) {
+    li strong {
         display: none;
     }
 
@@ -575,7 +625,7 @@ footer section a {
 
     .titles {
         height: 9vh;
-        margin-top: 4vh;
+        margin-top: 0;
         border-top: 3px solid var(--text-dark);
         border-bottom: 3px solid var(--text-dark);
         background-color: var(--bg-white);
@@ -583,13 +633,17 @@ footer section a {
         font-size: 0.8em;
     }
 
-    .titles h3 {
+    .titles h2 {
         align-items: center;
         justify-content: center;
     }
 
     .titles .fas {
         margin-left: 4vw;
+    }
+
+    .titles .toggle-btn {
+        margin-right: 3vw;
     }
 
     .titles i {
@@ -620,7 +674,7 @@ footer section a {
         padding-bottom: 20px; /* Plus d'espace pour la lecture sur mobile */
     }
 
-    main article section h2 {
+    main article section h3 {
         line-height: 1.5;
         padding-top: 5px;
     }
@@ -630,7 +684,7 @@ footer section a {
     }
 
     footer {
-        min-height: 20vh;
+        min-height: 16vh;
     }
 
     footer div:first-child {
@@ -641,12 +695,17 @@ footer section a {
         margin-top: 2.5vh;
     }
 
-    footer div:nth-child(2) div {
-        display: none;
+    footer .col-lg-9 {
+        padding: 0 5vw 4vh;
     }
 
-    footer .col-lg-9 {
-        padding: 0;
+    footer section {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    footer section div {
+        width: 100%;
     }
 }
 
@@ -698,7 +757,7 @@ footer section a {
 
     .aboutme p {
         font-size: 1.1em;
-        text-align: left;
+        text-align: justify;
     }
 
     main article section {
@@ -723,7 +782,7 @@ footer section a {
         font-size: 1.2em;
     }
 
-    main article section h2 {
+    main article section h3 {
         line-height: 1.5;
         padding-top: 5px;
     }
@@ -733,7 +792,7 @@ footer section a {
     }
 
     footer {
-        min-height: 30vh;
+        min-height: 22vh;
     }
 
     footer section {
